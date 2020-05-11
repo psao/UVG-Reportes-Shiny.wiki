@@ -1,8 +1,8 @@
-Este archivo tiene una extención .ini, el cual se utiliza para poder almacenar los datos de la conexión a la base de datos donde se recuperara la información para desplegarlo en las gráficas.
+Este archivo tiene una extención **.ini**, el cual se utiliza para poder almacenar los datos de la conexión a la base de datos donde se recuperara la información para desplegarlo en las gráficas.
 
 Su estructura es la siguiente:
 
-```Python
+```
 [connection]
 host = dns.abasededatos.com
 port = 0000
